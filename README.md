@@ -29,13 +29,6 @@ These results highlight the effectiveness of the LSTM model in processing sequen
 
 ---
 
-## 🛠️ System Architecture & Features
-* **Feature Extraction:** MFCCs (Mel-Frequency Cepstral Coefficients), Chroma, and Mel-scaled spectrograms extracted using `librosa`.
-* **Model Pipeline:** Sequential LSTM layers integrated with Dropout and Batch Normalization layers to mitigate overfitting.
-* **Classification:** Multi-class classification mapping to primary emotional states (e.g., Happy, Sad, Angry, Fearful, Neutral, Disgust, Surprise).
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
