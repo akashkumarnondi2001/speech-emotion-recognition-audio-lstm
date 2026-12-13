@@ -5,7 +5,7 @@ This repository contains the official source code and implementation for my B.Sc
 The project focuses on **Speech Emotion Recognition (SER)**, utilizing **Mel-Frequency Cepstral Coefficients (MFCCs)** and a **TimeDistributed + Long Short-Term Memory (LSTM)** neural network to classify human emotions from `.wav` audio signals, paired with an interactive **Tkinter desktop GUI** for live inference.
 
 > 📄 **Published Paper:** *Speech Emotion Recognition from Audio Data Using LSTM Model* — IJACSA, Vol. 16, No. 7 (2025)  
-> 🔗 **[Read Publication](https://thesai.org)** | **DOI:** `10.14569/IJACSA.2025.0160726`
+> 🔗 **[Read Publication](https://thesai.org/Publications/ViewPaper?Volume=16&Issue=7&Code=IJACSA&SerialNo=26)** | **DOI:** `10.14569/IJACSA.2025.0160726`
 
 ---
 
